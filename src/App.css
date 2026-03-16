@@ -1,0 +1,40 @@
+.FormField{
+  margin: auto;
+    background: #c4b4b4;
+    padding: 10px;
+}
+.TextInput{
+    width: -webkit-fill-available;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    font-family: cursive;
+    margin-top: 5px;
+}
+.TableFormTitle{
+  margin-top: 10px;
+    font-size: 21px;
+}
+table{
+  background: grey;
+    color: white;
+    margin-top: -22px;
+    margin-bottom: 60px;
+}
+td{
+  background: white;
+    color: #252525;
+}
+th{
+  background: grey;
+    color: white;
+    margin-top: -22px;
+    margin-bottom: 60px;
+}
+.SubmitButton{
+  background: #c1c1d5;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid blue;
+}
